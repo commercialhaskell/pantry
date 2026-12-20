@@ -7,9 +7,9 @@ on:
     - master
   workflow_dispatch:
 
-# As of 2026-07-01:
-# * ubuntu-latest comes with Stack 3.11.1 and GHC 9.14.1
-# * windows-latest comes with Stack 3.11.1 and GHC 9.14.1
+# As of 2026-12-20:
+# * ubuntu-latest comes with Stack 3.11.1 and GHC 9.14.2
+# * windows-latest comes with Stack 3.11.1 and GHC 9.14.2
 # * macos-15-intel does not come with Haskell tools
 # * macos-latest does not come with Haskell tools
 
@@ -24,8 +24,8 @@ jobs:
         - ubuntu-latest
         snapshot:
         - stack-ghc-9.10.3.yaml
-        - stack-ghc-9.12.4.yaml
-        - stack-ghc-9.14.1.yaml
+        - stack-ghc-9.12.5.yaml
+        - stack-ghc-9.14.2.yaml
         include:
         # macos-15-intel will be the last that provides macOS/x86_64
         - os: macos-15-intel
@@ -59,7 +59,7 @@ jobs:
 
         if [[ "${{ matrix.os }}" == "macos-15-intel" || "${{ matrix.os }}" == "macos-latest" ]]
         then
-          # As at 2026-07-01:
+          # As at 2026-12-20:
           #
           # * macos-15-intel does not include Haskell tools; and
           # * macos-latest does not include Haskell tools.

@@ -1,3 +1,0 @@
-# Snapshot specification for GHC 9.14.1.
-snapshot: nightly-2026-07-11 # GHC 9.12.4
-compiler: ghc-9.14.1
