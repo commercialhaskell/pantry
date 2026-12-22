@@ -29,12 +29,12 @@ jobs:
         include:
         # macos-15-intel will be the last that provides macOS/x86_64
         - os: macos-15-intel
-          snapshot: stack-ghc-9.10.3.yaml
+          snapshot: stack-ghc-9.12.5.yaml
         # macos-latest provides macOS/AArch64 (M1)
         - os: macos-latest
-          snapshot: stack-ghc-9.10.3.yaml
+          snapshot: stack-ghc-9.12.5.yaml
         - os: windows-latest
-          snapshot: stack-ghc-9.10.3.yaml
+          snapshot: stack-ghc-9.12.5.yaml
     steps:
     - name: Clone project
       uses: actions/checkout@v7
@@ -77,7 +77,7 @@ jobs:
         - ubuntu-latest
         - windows-latest
         snapshot:
-        - stack-ghc-9.10.3.yaml
+        - stack-ghc-9.12.5.yaml
     steps:
     - name: Clone project
       uses: actions/checkout@v7

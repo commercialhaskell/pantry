@@ -1,2 +1,2 @@
 # Snapshot specification for GHC 9.12.5.
-snapshot: nightly-2026-12-19 # GHC 9.12.5
+snapshot: lts-25.2 # GHC 9.12.5
